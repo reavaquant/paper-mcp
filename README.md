@@ -1,4 +1,4 @@
-# Anara Quant Research
+# Quant Finance Papers MCP
 
 Minimal research cockpit for exploring a private Anara paper library with OpenAI.
 
